@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+</head>
+<body>
+  <h1>Student Task Manager</h1>
+
+    <!-- Dashboard Summary-->
+     <section id="dashboard"></section>
+
+  <form id="task-form">
+  <label for="title">Title:</label><br>
+  <input type="text" id="title" name="title"><br>
+
+  <label for="description">Description:</label><br>
+  <input type="text" id="description" name="description"><br>
+  
+  <label for="course">Course</label><br>
+  <input type="text" id="course" name="course"><br>
+  
+  <label for="date">Date:</label><br>
+  <input type="date" id="date" name="date"><br>
+  
+  <label for="priority">Priority:</label><br>
+  <select id="priority" name="priority">
+      <option value="Low">Low</option>
+      <option value="Medium">Medium</option>
+      <option value="High">High</option>
+  </select><br>
+  
+  <label for="category">Category</label><br>
+  <select id="category" name="category">
+    <option value="Assignment">Assignment</option>
+    <option value="Project">Project</option>
+    <option value="Exam">Exam</option>
+    <option value="Personal">Personal</option>
+  </select><br>
+
+  <label for="completed">Completed:</label><br>
+  <input type="checkbox" id="completed" name="completed"><br>
+
+  <button type="submit">Add Task</button>
+</form>
+
+<hr>
+
+<input type="text" id="search-input" placeholder="Search tasks...">
+<div id="task-list"></div>
+<div id="filter-controls">
+  <button type="button">Filter</button>
+</div>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
+
