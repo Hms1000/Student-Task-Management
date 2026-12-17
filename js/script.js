@@ -216,6 +216,17 @@ document.getElementById("task-form")
     dashboard.render()
 })
 
+document.getElementById("search-input")
+.addEventListener("input", (event) => {
+    const searchTerm = event.target.value
+    if (searchTerm.trim() === "") {
+        dashboard.renderTasks();
+    } else {
+    const results = taskManager.searchTasks(searchTerm);
+    dashboard.renderTasks(results)
+    }
+});
+
 
 
 
