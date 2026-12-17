@@ -228,6 +228,17 @@ document.getElementById("search-input")
 });
 
 
+document.getElementById("filter-priority")
+.addEventListener("input", (event) => {
+    const filterTerm = event.target.value
+    if (filterTerm.trim() === "all") {
+        dashboard.renderTasks();
+    } else {
+    const results = taskManager.filterTasks(filterTerm);
+    dashboard.renderTasks(results)
+    }
+});
+
 
 
 
