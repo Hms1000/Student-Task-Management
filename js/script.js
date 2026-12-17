@@ -196,14 +196,7 @@ class Dashboard {
     }
 }
 
-const mathTask = new Task("Calculus Assignment 3", "Worksheet", "Mathematics", "2026-12-18", "High");
-const csProject = new Task("Final Software Project", "Build app", "Computer Science", "2026-12-22", "High", "Project");
-const historyExam = new Task("Midterm History Exam", "Chapters 1-6", "History", "2026-12-10", "Medium", "Exam");
-const personalTask = new Task("Personal Workout", "5km run", "Personal", "2026-12-15", "Low", "Personal" );
-const physicsLab = new Task("Physics Lab Assignment", "Lab report", "Physics", "2026-12-19", "Medium", "Exam");
-
 const taskManager = new TaskManager()
-taskManager.addTask(mathTask, csProject, historyExam, personalTask, physicsLab  )
 const dashboard = new Dashboard(taskManager)
 dashboard.render()
 
