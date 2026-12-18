@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff4eb;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+.card {
+  background: white;
+  border: 2px solid #f27722;
+  border-radius: 14px;
+  padding: 24px;
+  max-width: 420px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/*stack form labels*/
+#task-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/*
